@@ -1,0 +1,10 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:views="using:PasswordManager.Views"
+    x:Class="PasswordManager.Views.MainWindow"
+    Title="PasswordManager"
+    Height="750" Width="450"
+>
+    <views:MainView />
+</Window>
